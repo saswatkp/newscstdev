@@ -1,0 +1,9 @@
+:root {
+    --maroon: #6B1F07;
+    --gold: #F6C90E;
+}
+.bg-maroon { background-color: var(--maroon) !important; }
+.text-maroon { color: var(--maroon) !important; }
+.btn-maroon { background-color: var(--maroon); color: white; }
+.btn-maroon:hover { background-color: #501605; color: white; }
+body { font-family: 'Poppins', sans-serif; }
