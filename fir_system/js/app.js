@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Auth Check
     const path = window.location.pathname;
     if (path.includes('dashboard') || path.includes('fir')) {
         if (!localStorage.getItem('isLoggedIn')) {
@@ -6,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Init Data
     if (!localStorage.getItem('firRecords')) {
         fetch('js/data.json')
             .then(res => res.json())
@@ -34,13 +36,14 @@ function login(e) {
 function renderDashboard() {
     const records = Storage.getRecords();
     document.getElementById('total-firs').innerText = records.length;
-    document.getElementById('pending-jer').innerText = records.filter(r => !r.jerReceived).length;
+    // Check JER_STATUS == "1" means Received, so != "1" is Pending
+    document.getElementById('pending-jer').innerText = records.filter(r => r.JER_STATUS !== "1").length;
     document.getElementById('paid-cases').innerText = records.filter(r => r.status.includes('Paid')).length;
 
     const ctx = document.getElementById('districtChart');
     if (ctx) {
         const counts = {};
-        records.forEach(r => counts[r.district] = (counts[r.district] || 0) + 1);
+        records.forEach(r => counts[r.DISTRICT_NAME] = (counts[r.DISTRICT_NAME] || 0) + 1);
         new Chart(ctx.getContext('2d'), {
             type: 'bar',
             data: {
@@ -50,6 +53,7 @@ function renderDashboard() {
         });
     }
 
+    // Recent Report Logic
     const reportTable = document.getElementById('recent-report');
     if (reportTable) {
         reportTable.innerHTML = '';
@@ -61,8 +65,8 @@ function renderDashboard() {
             else if(r.status.includes('Sanctioned')) badgeClass = 'bg-info text-dark';
 
             reportTable.innerHTML += `<tr>
-                <td>${r.firNo}</td>
-                <td>${r.victimName}</td>
+                <td>${r.FIR_NO}</td>
+                <td>${r.VICTIM_PERSON_NAME}</td>
                 <td><span class="badge ${badgeClass}">${r.status}</span></td>
             </tr>`;
         });
@@ -85,32 +89,32 @@ function renderFIRModules() {
         // Module 1: FIR Records
         if(t1) {
             t1.innerHTML += `<tr>
-                <td>${r.firNo}</td>
-                <td>${r.date}</td>
-                <td>${r.district}</td>
-                <td>${r.victimName}</td>
+                <td>${r.FIR_NO}</td>
+                <td>${r.REG_DT}</td>
+                <td>${r.DISTRICT_NAME}</td>
+                <td>${r.VICTIM_PERSON_NAME}</td>
                 <td>${r.status}</td>
             </tr>`;
         }
 
         // Module 2: Sanctioned Details
         if(t2) {
-            const jerStatus = r.jerReceived ? '<span class="text-success">Received</span>' : '<span class="text-danger">Pending</span>';
+            const jerStatus = (r.JER_STATUS === "1") ? '<span class="text-success">Received</span>' : '<span class="text-danger">Pending</span>';
             t2.innerHTML += `<tr>
-                <td>${r.firNo}</td>
-                <td>${r.section}</td>
+                <td>${r.FIR_NO}</td>
+                <td>${r.ACT_SECTION}</td>
                 <td>₹${r.sanctionedAmount}</td>
                 <td>${jerStatus}</td>
             </tr>`;
         }
 
         // Module 3: To Process (Only if JER Received)
-        if (r.jerReceived && t3) {
+        if (r.JER_STATUS === "1" && t3) {
             r.payments.forEach((p, i) => {
                 if (p.status === 'Approved' || p.status === 'Pending') {
                     t3.innerHTML += `<tr>
-                        <td>${r.firNo}</td>
-                        <td>${r.victimName}</td>
+                        <td>${r.FIR_NO}</td>
+                        <td>${r.VICTIM_PERSON_NAME}</td>
                         <td>${p.stage}</td>
                         <td>₹${p.amount}</td>
                         <td><span class="badge bg-secondary">${p.status}</span></td>
@@ -125,8 +129,8 @@ function renderFIRModules() {
             r.payments.forEach((p, i) => {
                 if (p.status === 'Processing') {
                     t4.innerHTML += `<tr>
-                        <td>${r.firNo}</td>
-                        <td>${r.victimName}</td>
+                        <td>${r.FIR_NO}</td>
+                        <td>${r.VICTIM_PERSON_NAME}</td>
                         <td>${p.stage}</td>
                         <td>₹${p.amount}</td>
                         <td>
@@ -182,9 +186,7 @@ function saveTxn(id, idx) {
 
         // If Phase 1 paid, unlock Phase 2 (Simulator logic)
         if(r.payments[idx].stage.includes('Phase 1')) {
-             // 50% chance to unlock Phase 2 immediately
-             // In real app, this would be another approval step
-             // For simulation, let's just add it as Approved
+             // 50% chance to unlock Phase 2
              r.payments.push({
                 "stage": "Phase 2 (50%)",
                 "amount": r.payments[idx].amount * 2,
