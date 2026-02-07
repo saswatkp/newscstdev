@@ -1,0 +1,508 @@
+[
+  {
+    "id": 1,
+    "firNo": 1001,
+    "district": "Khordha",
+    "policeStation": "Saheed Nagar",
+    "date": "2023-10-01",
+    "victimName": "Ramesh Kumar",
+    "gender": "Male",
+    "community": "SC",
+    "section": "3(2)(v)",
+    "mobile": "9876543200",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 100000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 2,
+    "firNo": 1002,
+    "district": "Cuttack",
+    "policeStation": "Lalbag",
+    "date": "2023-10-02",
+    "victimName": "Sita Devi",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543201",
+    "jerReceived": true,
+    "jerDate": "2023-10-11",
+    "sanctionedAmount": 105000,
+    "status": "Sanctioned",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 26000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "firNo": 1003,
+    "district": "Puri",
+    "policeStation": "Sea Beach",
+    "date": "2023-10-03",
+    "victimName": "Gopal Das",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543202",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 110000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 4,
+    "firNo": 1004,
+    "district": "Ganjam",
+    "policeStation": "Berhampur Town",
+    "date": "2023-10-04",
+    "victimName": "Lakshmi Naik",
+    "gender": "Female",
+    "community": "SC",
+    "section": "3(1)(w)",
+    "mobile": "9876543203",
+    "jerReceived": true,
+    "jerDate": "2023-10-13",
+    "sanctionedAmount": 115000,
+    "status": "Processing Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 28000,
+        "status": "Processing",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "firNo": 1005,
+    "district": "Sambalpur",
+    "policeStation": "Dhanupali",
+    "date": "2023-10-05",
+    "victimName": "Kishore Munda",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543204",
+    "jerReceived": true,
+    "jerDate": "2023-10-14",
+    "sanctionedAmount": 120000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 29000,
+        "status": "Paid",
+        "txnId": "TXN10004",
+        "batchId": "BATCH204",
+        "date": "2023-11-15"
+      },
+      {
+        "stage": "Phase 2 (50%)",
+        "amount": 58000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "firNo": 1006,
+    "district": "Balasore",
+    "policeStation": "Sahadevkhunta",
+    "date": "2023-10-06",
+    "victimName": "Arjun Singh",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543205",
+    "jerReceived": true,
+    "jerDate": "2023-10-15",
+    "sanctionedAmount": 125000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 30000,
+        "status": "Paid",
+        "txnId": "TXN10005",
+        "batchId": "BATCH205",
+        "date": "2023-11-15"
+      },
+      {
+        "stage": "Phase 2 (50%)",
+        "amount": 60000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "firNo": 1007,
+    "district": "Bhadrak",
+    "policeStation": "Rural",
+    "date": "2023-10-07",
+    "victimName": "Mina Tudu",
+    "gender": "Male",
+    "community": "SC",
+    "section": "3(2)(v)",
+    "mobile": "9876543206",
+    "jerReceived": true,
+    "jerDate": "2023-10-16",
+    "sanctionedAmount": 130000,
+    "status": "Sanctioned",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 31000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "firNo": 1008,
+    "district": "Mayurbhanj",
+    "policeStation": "Baripada Town",
+    "date": "2023-10-08",
+    "victimName": "Ravi Naik",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543207",
+    "jerReceived": true,
+    "jerDate": "2023-10-17",
+    "sanctionedAmount": 135000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 32000,
+        "status": "Paid",
+        "txnId": "TXN10007",
+        "batchId": "BATCH207",
+        "date": "2023-11-15"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "firNo": 1009,
+    "district": "Jajpur",
+    "policeStation": "Jajpur Road",
+    "date": "2023-10-09",
+    "victimName": "Sunita Behera",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543208",
+    "jerReceived": true,
+    "jerDate": "2023-10-18",
+    "sanctionedAmount": 140000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 33000,
+        "status": "Paid",
+        "txnId": "TXN10008",
+        "batchId": "BATCH208",
+        "date": "2023-11-15"
+      },
+      {
+        "stage": "Phase 2 (50%)",
+        "amount": 66000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "firNo": 1010,
+    "district": "Angul",
+    "policeStation": "Talcher",
+    "date": "2023-10-10",
+    "victimName": "Bijay Sethi",
+    "gender": "Female",
+    "community": "SC",
+    "section": "3(1)(w)",
+    "mobile": "9876543209",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 145000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 11,
+    "firNo": 1011,
+    "district": "Kendujhar",
+    "policeStation": "Town PS",
+    "date": "2023-10-11",
+    "victimName": "Anil Oram",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543210",
+    "jerReceived": true,
+    "jerDate": "2023-10-20",
+    "sanctionedAmount": 150000,
+    "status": "Processing Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 35000,
+        "status": "Processing",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "firNo": 1012,
+    "district": "Jagatsinghpur",
+    "policeStation": "Sadar",
+    "date": "2023-10-12",
+    "victimName": "Geeta Soren",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543211",
+    "jerReceived": true,
+    "jerDate": "2023-10-21",
+    "sanctionedAmount": 155000,
+    "status": "Sanctioned",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 36000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "firNo": 1013,
+    "district": "Sundargarh",
+    "policeStation": "Rourkela",
+    "date": "2023-10-13",
+    "victimName": "Manoj Bhoi",
+    "gender": "Male",
+    "community": "SC",
+    "section": "3(2)(v)",
+    "mobile": "9876543212",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 160000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 14,
+    "firNo": 1014,
+    "district": "Koraput",
+    "policeStation": "Jeypore",
+    "date": "2023-10-14",
+    "victimName": "Rina Majhi",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543213",
+    "jerReceived": true,
+    "jerDate": "2023-10-23",
+    "sanctionedAmount": 165000,
+    "status": "Processing Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 38000,
+        "status": "Processing",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "firNo": 1015,
+    "district": "Rayagada",
+    "policeStation": "Gunupur",
+    "date": "2023-10-15",
+    "victimName": "Suresh Jena",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543214",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 170000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 16,
+    "firNo": 1016,
+    "district": "Nabarangpur",
+    "policeStation": "Umerkote",
+    "date": "2023-10-16",
+    "victimName": "Pooja Dehury",
+    "gender": "Female",
+    "community": "SC",
+    "section": "3(1)(w)",
+    "mobile": "9876543215",
+    "jerReceived": true,
+    "jerDate": "2023-10-25",
+    "sanctionedAmount": 175000,
+    "status": "Processing Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 40000,
+        "status": "Processing",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "firNo": 1017,
+    "district": "Kalahandi",
+    "policeStation": "Bhawanipatna",
+    "date": "2023-10-17",
+    "victimName": "Kamal Lochan",
+    "gender": "Male",
+    "community": "ST",
+    "section": "3(2)(v)",
+    "mobile": "9876543216",
+    "jerReceived": true,
+    "jerDate": "2023-10-26",
+    "sanctionedAmount": 180000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 41000,
+        "status": "Paid",
+        "txnId": "TXN10016",
+        "batchId": "BATCH216",
+        "date": "2023-11-15"
+      },
+      {
+        "stage": "Phase 2 (50%)",
+        "amount": 82000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "firNo": 1018,
+    "district": "Nuapada",
+    "policeStation": "Khariar",
+    "date": "2023-10-18",
+    "victimName": "Sabitri Pradhan",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543217",
+    "jerReceived": false,
+    "jerDate": null,
+    "sanctionedAmount": 185000,
+    "status": "Pending JER",
+    "payments": []
+  },
+  {
+    "id": 19,
+    "firNo": 1019,
+    "district": "Bargarh",
+    "policeStation": "Padampur",
+    "date": "2023-10-19",
+    "victimName": "Deepak Mallick",
+    "gender": "Male",
+    "community": "SC",
+    "section": "3(2)(v)",
+    "mobile": "9876543218",
+    "jerReceived": true,
+    "jerDate": "2023-10-28",
+    "sanctionedAmount": 190000,
+    "status": "Processing Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 43000,
+        "status": "Processing",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "firNo": 1020,
+    "district": "Jharsuguda",
+    "policeStation": "Brajarajnagar",
+    "date": "2023-10-20",
+    "victimName": "Manasi Patra",
+    "gender": "Female",
+    "community": "ST",
+    "section": "3(1)(w)",
+    "mobile": "9876543219",
+    "jerReceived": true,
+    "jerDate": "2023-10-29",
+    "sanctionedAmount": 195000,
+    "status": "Paid Phase 1",
+    "payments": [
+      {
+        "stage": "Phase 1 (25%)",
+        "amount": 44000,
+        "status": "Paid",
+        "txnId": "TXN10019",
+        "batchId": "BATCH219",
+        "date": "2023-11-15"
+      },
+      {
+        "stage": "Phase 2 (50%)",
+        "amount": 88000,
+        "status": "Approved",
+        "txnId": null,
+        "batchId": null,
+        "date": null
+      }
+    ]
+  }
+]
